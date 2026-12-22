@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мультики на заказ | Илья, Алматы</title>
+  <meta name="description" content="Делаю мультики по фото: про тебя, близких и бизнес. Алматы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+
+  <!-- ОФОРМЛЕНИЕ: цвета, шрифты, отступы -->
+  <style>
+    :root {
+      --fon: #2b2230;
+      --tekst: #f6e9d8;
+      --tihiy: #c9b6ad;
+      --akcent: #ffc24b;
+      --liniya: #54435a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--fon);
+      color: var(--tekst);
+      font: 18px/1.6 "Golos Text", system-ui, sans-serif;
+    }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 400px;
+      gap: 64px;
+      align-items: start;
+    }
+    h1, h2 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; text-wrap: balance; }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; margin: 0 0 24px; }
+    h2 { font-size: 22px; margin: 56px 0 8px; }
+    p { margin: 0 0 32px; max-width: 34em; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { padding: 16px 0; border-bottom: 1px solid var(--liniya); }
+    li span { display: block; color: var(--tihiy); font-size: 16px; }
+    .knopka {
+      display: inline-block;
+      padding: 16px 28px;
+      border-radius: 12px;
+      background: var(--akcent);
+      color: #2b2230;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .knopka:hover { background: #ffd27a; }
+    .knopka:focus-visible { outline: 3px solid var(--tekst); outline-offset: 3px; }
+    .video { container-type: inline-size; }
+    .video iframe {
+      display: block;
+      width: 100%;
+      height: calc(125cqw + 208px);
+      border: 0;
+      border-radius: 16px;
+      background: #fff;
+    }
+    .video a { display: inline-block; margin-top: 12px; color: var(--tihiy); font-size: 16px; }
+    @media (max-width: 860px) {
+      main { grid-template-columns: minmax(0, 1fr); gap: 48px; padding: 40px 20px; }
+      .video { max-width: 400px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- ТЕКСТ: его можно спокойно менять -->
+    <div>
+      <h1>Мультики на заказ по твоему фото</h1>
+      <p>Привет! Я Илья из Алматы. Делаю мультики с помощью ИИ: про тебя, близких и бизнес.</p>
+      <a class="knopka" href="https://ig.me/m/ilya.ai.almaty">Написать в Instagram</a>
+
+      <h2>Что я делаю</h2>
+      <ul>
+        <li>Мультик в подарок <span>Про маму, друга, любимого человека</span></li>
+        <li>Поздравление <span>На Новый год, день рождения и другие праздники</span></li>
+        <li>Мультик для бизнеса <span>Реклама, которую интересно досмотреть</span></li>
+      </ul>
+    </div>
+
+    <!-- ВИДЕО: чтобы добавить ещё одно, скопируй блок div целиком и поменяй код DhLPUnAuBbS на код нового видео -->
+    <div class="video">
+      <iframe src="https://www.instagram.com/p/DhLPUnAuBbS/embed/" title="Мультик в подарок маме" loading="lazy" scrolling="no" allowfullscreen></iframe>
+      <a href="https://www.instagram.com/p/DhLPUnAuBbS/">Открыть видео в Instagram</a>
+    </div>
+
+  </main>
+</body>
+</html>
