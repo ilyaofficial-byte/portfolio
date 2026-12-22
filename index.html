@@ -40,6 +40,8 @@
     p { margin: 0 0 32px; max-width: 34em; }
     ul { list-style: none; margin: 0; padding: 0; }
     li { padding: 16px 0; border-bottom: 1px solid var(--liniya); }
+    li b { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; font-weight: 500; }
+    li em { font-style: normal; color: var(--akcent); white-space: nowrap; }
     li span { display: block; color: var(--tihiy); font-size: 16px; }
     .knopka {
       display: inline-block;
@@ -78,11 +80,21 @@
       <p>Привет! Я Илья из Алматы. Делаю мультики с помощью ИИ: про тебя, близких и бизнес.</p>
       <a class="knopka" href="https://ig.me/m/ilya.ai.almaty">Написать в Instagram</a>
 
-      <h2>Что я делаю</h2>
+      <!-- ЦЕНЫ И СРОКИ: меняй цифры здесь -->
+      <h2>Цены и сроки</h2>
       <ul>
-        <li>Мультик в подарок <span>Про маму, друга, любимого человека</span></li>
-        <li>Поздравление <span>На Новый год, день рождения и другие праздники</span></li>
-        <li>Мультик для бизнеса <span>Реклама, которую интересно досмотреть</span></li>
+        <li>
+          <b>Поздравление <em>от 15 000 ₸</em></b>
+          <span>До 15 секунд, один герой по фото. Готово за 2-3 дня</span>
+        </li>
+        <li>
+          <b>Мультик в подарок <em>от 30 000 ₸</em></b>
+          <span>До 30 секунд, своя история, до трёх героев, озвучка. Готово за 3-5 дней</span>
+        </li>
+        <li>
+          <b>Мультик для бизнеса <em>от 50 000 ₸</em></b>
+          <span>До 30 секунд, сценарий под твой товар, озвучка. Готово за 5-7 дней</span>
+        </li>
       </ul>
     </div>
 
